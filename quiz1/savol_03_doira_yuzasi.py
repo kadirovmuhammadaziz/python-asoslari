@@ -4,10 +4,11 @@
 # hisoblang va konsolga chiqaring.
 # ------------------------------------------------------------
 # Bu darsda o'rganamiz:
-#   1) import        - tayyor modulni chaqirish
-#   2) math.pi       - π soni (3.14159...)
-#   3) **            - daraja olish
-#   4) float         - kasr son turi
+#   1) formulani kodga o'girish
+#   2) o'zgarmas qiymat (pi) ni o'zgaruvchida saqlash
+#   3) **  - daraja olish
+#   4) float - kasr son turi
+# Hech qanday import kerak emas.
 # ============================================================
 
 
@@ -15,42 +16,32 @@
 # 1-QADAM: formulani bilamiz
 # ------------------------------------------------------------
 # Doira yuzasi:  S = π * r²
-#   π (pi) ≈ 3.14159...
+#   π (pi) ≈ 3.14159
 #   r      - radius
 #   r²     - radiusning kvadrati (r * r)
 
 
 # ------------------------------------------------------------
-# 2-QADAM: math modulini chaqiramiz
+# 2-QADAM: kerakli qiymatlarni o'zgaruvchilarga yozamiz
 # ------------------------------------------------------------
-# Python'da ko'p narsa tayyor "modul"larda turadi.
-# math - matematika uchun modul. π ni o'zimiz yozmaymiz,
-# Python'ning o'zidan olamiz (aniqroq bo'ladi).
-# import har doim faylning ENG TEPASIDA yoziladi.
-import math
+pi = 3.14159   # π sonini o'zimiz yozamiz. Bu float (kasr son).
+r = 7          # radius
 
 
 # ------------------------------------------------------------
-# 3-QADAM: radiusni saqlaymiz
+# 3-QADAM: formulani kodga o'giramiz
 # ------------------------------------------------------------
-r = 7
-
-
-# ------------------------------------------------------------
-# 4-QADAM: formulani kodga o'giramiz
-# ------------------------------------------------------------
-# math.pi   -> math modulidagi π
-# r ** 2    -> r ning kvadrati (** daraja belgisi)
+# r ** 2  -> r ning kvadrati (** daraja belgisi)
 # Tartib: avval ** bajariladi, keyin *
-area = math.pi * r ** 2
+area = pi * r ** 2
 
 
 # ------------------------------------------------------------
-# 5-QADAM: chiqaramiz
+# 4-QADAM: chiqaramiz
 # ------------------------------------------------------------
 print("Doira yuzasi:", area)
-# Natija: Doira yuzasi: 153.93804002589985
-# Bu float (kasr son) - kasr qismi ko'p raqamli bo'ladi.
+# Natija: Doira yuzasi: 153.93790999999998 (taxminan 153.94)
+# Kasr qismidagi uzun raqamlar float'ning odatiy holati.
 
 
 # ------------------------------------------------------------
@@ -63,14 +54,13 @@ print("Yaxlitlangan:", round(area, 2))   # 153.94
 # ------------------------------------------------------------
 # KO'P UCHRAYDIGAN XATOLAR
 # ------------------------------------------------------------
-# area = pi * r ** 2        -> "math." yozilmagan: NameError
-# (import math unutilgan)   -> NameError: name 'math' is not defined
-# area = math.pi * r * 2    -> "**" o'rniga "*" : bu kvadrat emas, 2 ga ko'paytirish
-# area = math.pi * (r ** 2) -> bu ham to'g'ri, qavs ixtiyoriy
+# area = pi * r * 2     -> "**" o'rniga "*": bu kvadrat emas, 2 ga ko'paytirish
+# area = pi * (r ** 2)  -> bu ham to'g'ri, qavs ixtiyoriy
+# pi ni yozmay ishlatish -> NameError: name 'pi' is not defined
 
 
 # ------------------------------------------------------------
 # MASHQ (o'zingiz bajaring)
 # ------------------------------------------------------------
 # 1) Radiusni 10 ga o'zgartiring. Yuza qancha bo'ladi?
-# 2) Aylana uzunligini ham chiqaring: 2 * math.pi * r
+# 2) Aylana uzunligini ham chiqaring: 2 * pi * r

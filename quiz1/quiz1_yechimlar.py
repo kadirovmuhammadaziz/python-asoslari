@@ -5,7 +5,7 @@
 # Ishga tushirish: python quiz1_yechimlar.py
 # ============================================================
 
-import math  # math moduli: pi (3.14159...) kabi tayyor qiymatlar uchun
+pi = 3.14159  # π soni. Import kerak emas, o'zimiz o'zgaruvchiga yozamiz
 
 
 # ------------------------------------------------------------
@@ -35,7 +35,7 @@ def q2():
 # ------------------------------------------------------------
 def q3():
     r = 7
-    area = math.pi * r ** 2  # formula: π * r²  (** bu daraja)
+    area = pi * r ** 2       # formula: π * r²  (** bu daraja)
     print("Doira yuzasi:", area)   # ≈ 153.94
 
 
@@ -208,8 +208,8 @@ def q19():
 # ------------------------------------------------------------
 def q20():
     r = float(input("Radius: "))
-    print("Yuza:", math.pi * r ** 2)           # π * r²
-    print("Aylana uzunligi:", 2 * math.pi * r) # 2 * π * r
+    print("Yuza:", pi * r ** 2)           # π * r²
+    print("Aylana uzunligi:", 2 * pi * r) # 2 * π * r
 
 
 # ------------------------------------------------------------

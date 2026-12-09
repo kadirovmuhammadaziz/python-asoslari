@@ -27,7 +27,7 @@ Har savol alohida faylda, o'qitish uslubidagi izohlar bilan:
 |---|---|---|
 | 1 | `quiz1/savol_01_ism_va_yosh.py` | `print()`, o'zgaruvchi, `str` va `int` |
 | 2 | `quiz1/savol_02_oy_hafta_kun.py` | arifmetik amallar, o'zgaruvchi bilan hisoblash |
-| 3 | `quiz1/savol_03_doira_yuzasi.py` | `import math`, `math.pi`, daraja `**`, `float` |
+| 3 | `quiz1/savol_03_doira_yuzasi.py` | formulani kodga o'girish, `**`, `float` (importsiz) |
 
 To'liq yechimlar: `quiz1/quiz1_yechimlar.py`
 
