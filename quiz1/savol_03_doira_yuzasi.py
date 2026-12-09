@@ -40,7 +40,7 @@ area = pi * r ** 2
 # 4-QADAM: chiqaramiz
 # ------------------------------------------------------------
 print("Doira yuzasi:", area)
-# Natija: Doira yuzasi: 153.93790999999998 (taxminan 153.94)
+# Natija: Doira yuzasi: 153.93791 (taxminan 153.94)
 # Kasr qismidagi uzun raqamlar float'ning odatiy holati.
 
 
