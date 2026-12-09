@@ -19,6 +19,16 @@ Python'ni noldan o'rganish: Quiz 1 tayyorgarligi va 1 haftalik dars.
 | 6 | Fayllar va xatolar bilan ishlash (`try/except`) |
 | 7 | Kichik loyiha |
 
+## Quiz 1 darslari
+
+Har savol alohida faylda, o'qitish uslubidagi izohlar bilan:
+
+| Savol | Fayl | Mavzu |
+|---|---|---|
+| 1 | `quiz1/savol_01_ism_va_yosh.py` | `print()`, o'zgaruvchi, `str` va `int` |
+
+To'liq yechimlar: `quiz1/quiz1_yechimlar.py`
+
 ## Ishga tushirish
 
 ```bash
