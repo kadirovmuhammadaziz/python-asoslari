@@ -26,6 +26,7 @@ Har savol alohida faylda, o'qitish uslubidagi izohlar bilan:
 | Savol | Fayl | Mavzu |
 |---|---|---|
 | 1 | `quiz1/savol_01_ism_va_yosh.py` | `print()`, o'zgaruvchi, `str` va `int` |
+| 2 | `quiz1/savol_02_oy_hafta_kun.py` | arifmetik amallar, o'zgaruvchi bilan hisoblash |
 
 To'liq yechimlar: `quiz1/quiz1_yechimlar.py`
 
