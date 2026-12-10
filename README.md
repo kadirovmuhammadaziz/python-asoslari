@@ -30,6 +30,7 @@ Har savol alohida faylda, o'qitish uslubidagi izohlar bilan:
 | 3 | `quiz1/savol_03_doira_yuzasi.py` | formulani kodga o'girish, `**`, `float` (importsiz) |
 | 4 | `quiz1/savol_04_yosh_oy_kun_soat_daqiqa.py` | birliklarni ketma-ket aylantirish (zanjir usuli) |
 | 5 | `quiz1/savol_05_orta_qiymat.py` | qavs va amallar tartibi, `/` natijasi `float` |
+| 6 | `quiz1/savol_06_tort_amal.py` | `+ - * /`, print ichida hisoblash, nolga bo'lish xatosi |
 
 To'liq yechimlar: `quiz1/quiz1_yechimlar.py`
 
