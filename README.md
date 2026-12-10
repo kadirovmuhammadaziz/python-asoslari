@@ -29,6 +29,7 @@ Har savol alohida faylda, o'qitish uslubidagi izohlar bilan:
 | 2 | `quiz1/savol_02_oy_hafta_kun.py` | arifmetik amallar, o'zgaruvchi bilan hisoblash |
 | 3 | `quiz1/savol_03_doira_yuzasi.py` | formulani kodga o'girish, `**`, `float` (importsiz) |
 | 4 | `quiz1/savol_04_yosh_oy_kun_soat_daqiqa.py` | birliklarni ketma-ket aylantirish (zanjir usuli) |
+| 5 | `quiz1/savol_05_orta_qiymat.py` | qavs va amallar tartibi, `/` natijasi `float` |
 
 To'liq yechimlar: `quiz1/quiz1_yechimlar.py`
 
