@@ -32,6 +32,13 @@ Har savol alohida faylda, o'qitish uslubidagi izohlar bilan:
 | 5 | `quiz1/savol_05_orta_qiymat.py` | qavs va amallar tartibi, `/` natijasi `float` |
 | 6 | `quiz1/savol_06_tort_amal.py` | `+ - * /`, print ichida hisoblash, nolga bo'lish xatosi |
 | 7 | `quiz1/savol_07_kvadrat_va_kub.py` | daraja `**`, kvadrat va kub |
+| 8 | `quiz1/savol_08_togri_turtburchak.py` | geometrik formulalar, qavs |
+| 9 | `quiz1/savol_09_ism_va_familiya.py` | `input()`, f-string |
+| 10 | `quiz1/savol_10_tugilgan_yil.py` | `int()`, `input()` doim matn qaytarishi |
+| 11 | `quiz1/savol_11_haftalik_ish_haqi.py` | `float()`, `int()` va `float()` farqi |
+| 12 | `quiz1/savol_12_ozgaruvchi_qiymati.py` | o'zgaruvchiga qayta qiymat berish |
+| 13 | `quiz1/savol_13_xatolarni_tuzatish.py` | `SyntaxError`, xato qidirish tartibi |
+| 14 | `quiz1/savol_14_ikki_son_orta.py` | `input()` + o'rtacha qiymat |
 
 To'liq yechimlar: `quiz1/quiz1_yechimlar.py`
 
