@@ -10,6 +10,7 @@ o'qitish uslubidagi izohlar, namunalar, ko'p uchraydigan xatolar va mashqlar bil
 ## Mundarija
 
 1. [Python nima?](#python-nima)
+   - Batafsil: [`malumot/python_haqida.md`](malumot/python_haqida.md)
 2. [Nima uchun Python?](#nima-uchun-python)
 3. [Python'ni qanday ishga tushiramiz](#pythonni-qanday-ishga-tushiramiz)
 4. [Birinchi dastur](#birinchi-dastur)
@@ -28,6 +29,7 @@ tilda yozib berishdir. Kompyuter o'zi o'ylamaydi, faqat yozilgan buyruqlarni baj
 
 - Pythonni Gvido van Rossum yaratgan, birinchi versiyasi 1991-yilda chiqqan.
 - Nomi ilondan emas, "Monty Python" komediya guruhidan olingan.
+- Batafsil ma'lumot (tarix, xususiyatlar, qo'llanish sohalari, `pip`): [`malumot/python_haqida.md`](malumot/python_haqida.md)
 - Python **interpretator** orqali ishlaydi: kodni yuqoridan pastga, qatorma-qator o'qiydi
   va har qatorni darhol bajaradi. Xato topilsa, o'sha qatorda to'xtaydi.
 
