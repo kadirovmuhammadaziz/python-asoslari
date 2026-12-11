@@ -1,5 +1,5 @@
 # ============================================================
-# QUIZ 1 | 1-SAVOL
+# DARS 1
 # Topshiriq: ismingiz va yoshingizni konsolga chiqaring.
 # ------------------------------------------------------------
 # Bu darsda o'rganamiz:

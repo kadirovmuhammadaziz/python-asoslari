@@ -1,5 +1,5 @@
 # ============================================================
-# QUIZ 1 | 10-SAVOL
+# DARS 10
 # Topshiriq: foydalanuvchidan tug'ilgan yilini so'rang,
 # taxminiy yoshini hisoblang (joriy yil 2026).
 # ------------------------------------------------------------

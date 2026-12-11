@@ -1,5 +1,5 @@
 # ============================================================
-# QUIZ 1 | 11-SAVOL
+# DARS 11
 # Topshiriq: foydalanuvchidan soatlik ish haqi va shu hafta
 # ishlagan soatlarini so'rang. Haftalik ish haqini chiqaring.
 # ------------------------------------------------------------

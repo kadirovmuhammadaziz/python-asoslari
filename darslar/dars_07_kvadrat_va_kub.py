@@ -1,5 +1,5 @@
 # ============================================================
-# QUIZ 1 | 7-SAVOL
+# DARS 7
 # Topshiriq: berilgan sonning kvadratini va kubini hisoblang
 # va konsolga chiqaring.
 # ------------------------------------------------------------

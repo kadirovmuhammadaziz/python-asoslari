@@ -1,5 +1,5 @@
 # ============================================================
-# QUIZ 1 | 6-SAVOL
+# DARS 6
 # Topshiriq: berilgan ikkita son uchun yig'indi, ayirma,
 # ko'paytma va bo'linmani hisoblang va konsolga chiqaring.
 # ------------------------------------------------------------

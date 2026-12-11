@@ -1,5 +1,5 @@
 # ============================================================
-# QUIZ 1 | 3-SAVOL
+# DARS 3
 # Topshiriq: radiusi 7 birlik bo'lgan doiraning yuzasini
 # hisoblang va konsolga chiqaring.
 # ------------------------------------------------------------

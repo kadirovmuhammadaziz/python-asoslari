@@ -1,5 +1,5 @@
 # ============================================================
-# QUIZ 1 | 2-SAVOL
+# DARS 2
 # Topshiriq: Siz 21 yoshdasiz. Taxminan necha oy, hafta va kun
 # yashaganingizni hisoblang va natijani chiqaring.
 # Kabisa yillarini hisobga olmang.

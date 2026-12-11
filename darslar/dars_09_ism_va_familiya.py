@@ -1,5 +1,5 @@
 # ============================================================
-# QUIZ 1 | 9-SAVOL
+# DARS 9
 # Topshiriq: foydalanuvchidan ism va familiyasini so'rang,
 # ikkita o'zgaruvchida saqlang va quyidagicha chiqaring:
 #   Hello, John Smith!

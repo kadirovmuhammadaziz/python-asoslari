@@ -1,5 +1,5 @@
 # ============================================================
-# QUIZ 1 | 4-SAVOL
+# DARS 4
 # Topshiriq: yoshingizni taxminan oy, kun, soat va daqiqalarda
 # hisoblang. Kabisa yillarini hisobga olmang.
 # ------------------------------------------------------------

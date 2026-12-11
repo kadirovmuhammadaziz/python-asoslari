@@ -1,5 +1,5 @@
 # ============================================================
-# QUIZ 1 | 12-SAVOL
+# DARS 12
 # Topshiriq: number nomli o'zgaruvchi yarating, qiymati 10.
 # Chiqaring. Keyin unga 25 bering va yana chiqaring.
 # Asl 10 qiymatiga nima bo'ldi?

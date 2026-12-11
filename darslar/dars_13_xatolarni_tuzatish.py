@@ -1,5 +1,5 @@
 # ============================================================
-# QUIZ 1 | 13-SAVOL
+# DARS 13
 # Topshiriq: quyidagi dasturda bir nechta xato bor. Toping
 # va tuzating.
 # ------------------------------------------------------------

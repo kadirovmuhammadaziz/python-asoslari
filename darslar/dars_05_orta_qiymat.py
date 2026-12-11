@@ -1,5 +1,5 @@
 # ============================================================
-# QUIZ 1 | 5-SAVOL
+# DARS 5
 # Topshiriq: berilgan to'rtta butun sonning o'rtacha qiymatini
 # hisoblang va float ko'rinishida chiqaring.
 # ------------------------------------------------------------
