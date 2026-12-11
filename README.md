@@ -145,10 +145,13 @@ Har dars `darslar/` papkasida. **0-dars bilan boshlang**, keyin tartib bilan dav
 | 13 | `darslar/dars_13_xatolarni_tuzatish.py` | `SyntaxError`, xato qidirish tartibi |
 | 14 | `darslar/dars_14_ikki_son_orta.py` | `input()` + o'rtacha qiymat |
 | 15 | `darslar/dars_15_quti_hajmi.py` | uchta `input()`, hajm formulasi |
+| 16 | `darslar/dars_16_kunlarni_soatga.py` | birliklarni aylantirish (kun, soat, daqiqa) `input()` bilan |
+| 17 | `darslar/dars_17_familiya_ism.py` | f-string'da tartibni almashtirish |
+| 18 | `darslar/dars_18_chegirma.py` | foizni hisoblash, qadamlarga bo'lish |
+| 19 | `darslar/dars_19_selsiy_farengeyt.py` | formulani kodga o'girish, tekshirish nuqtalari |
+| 20 | `darslar/dars_20_doira_aylana.py` | doira yuzasi va aylana uzunligi |
 
 To'liq yechimlar (izohlar bilan): `darslar/yechimlar.py`
-
-> 16–20-darslar tez orada qo'shiladi.
 
 ## Qanday o'rganish kerak
 
