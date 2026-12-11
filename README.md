@@ -39,6 +39,7 @@ Har dars alohida faylda, o'qitish uslubidagi izohlar bilan:
 | 12 | `darslar/dars_12_ozgaruvchi_qiymati.py` | o'zgaruvchiga qayta qiymat berish |
 | 13 | `darslar/dars_13_xatolarni_tuzatish.py` | `SyntaxError`, xato qidirish tartibi |
 | 14 | `darslar/dars_14_ikki_son_orta.py` | `input()` + o'rtacha qiymat |
+| 15 | `darslar/dars_15_quti_hajmi.py` | uchta `input()`, hajm formulasi |
 
 To'liq yechimlar: `darslar/yechimlar.py`
 
