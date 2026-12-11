@@ -1,33 +1,136 @@
 # Python asoslari
 
-Python'ni noldan o'rganish: qadam-baqadam darslar va 1 haftalik kurs.
+Python'ni noldan, qadam-baqadam o'rganish uchun darslar. Har dars alohida faylda,
+o'qitish uslubidagi izohlar, namunalar, ko'p uchraydigan xatolar va mashqlar bilan.
 
-## Mazmuni
+> Bu repo boshlovchilar uchun: oldingi dasturlash tajribasi shart emas.
 
-- `darslar/` — asosiy darslar: `print`, o'zgaruvchilar, ma'lumot turlari, amallar, `input()`, f-string
-- `hafta1/` — 1 haftalik Python kursi (keyingi bosqich)
+---
 
-## 1 haftalik reja
+## Mundarija
 
-| Kun | Mavzu |
-|---|---|
-| 1 | Takrorlash: `print`, o'zgaruvchi, `input`, amallar |
-| 2 | Shartlar: `if`, `elif`, `else` |
-| 3 | Sikllar: `for`, `while` |
-| 4 | Ro'yxatlar (`list`) va lug'atlar (`dict`) |
-| 5 | Funksiyalar |
-| 6 | Fayllar va xatolar bilan ishlash (`try/except`) |
-| 7 | Kichik loyiha |
+1. [Python nima?](#python-nima)
+2. [Nima uchun Python?](#nima-uchun-python)
+3. [Python'ni qanday ishga tushiramiz](#pythonni-qanday-ishga-tushiramiz)
+4. [Birinchi dastur](#birinchi-dastur)
+5. [Asosiy tushunchalar](#asosiy-tushunchalar)
+6. [Darslar ro'yxati](#darslar-royxati)
+7. [Qanday o'rganish kerak](#qanday-organish-kerak)
+8. [Xatolar lug'ati](#xatolar-lugati)
+9. [1 haftalik reja](#1-haftalik-reja)
 
-## Darslar
+---
 
-Har dars alohida faylda, o'qitish uslubidagi izohlar bilan:
+## Python nima?
+
+Python — dasturlash tili. Dasturlash esa kompyuterga aniq buyruqlarni u tushunadigan
+tilda yozib berishdir. Kompyuter o'zi o'ylamaydi, faqat yozilgan buyruqlarni bajaradi.
+
+- Pythonni Gvido van Rossum yaratgan, birinchi versiyasi 1991-yilda chiqqan.
+- Nomi ilondan emas, "Monty Python" komediya guruhidan olingan.
+- Python **interpretator** orqali ishlaydi: kodni yuqoridan pastga, qatorma-qator o'qiydi
+  va har qatorni darhol bajaradi. Xato topilsa, o'sha qatorda to'xtaydi.
+
+## Nima uchun Python?
+
+- **O'qish oson:** kod deyarli ingliz tiliga o'xshaydi.
+- **Boshlovchilar uchun qulay:** kam qoida, aniq xato xabarlari.
+- **Ko'p sohada ishlatiladi:**
+  - veb-saytlar (Django, Flask)
+  - Telegram botlar
+  - ma'lumotlar tahlili va sun'iy intellekt
+  - kundalik ishlarni avtomatlashtirish
+
+## Python'ni qanday ishga tushiramiz
+
+### 1-variant: o'rnatmasdan, brauzerda
+
+Onlayn kompilyatorlardan birini oching, o'rnatish shart emas:
+
+- https://www.programiz.com/python-programming/online-compiler
+
+### 2-variant: kompyuteringizga o'rnatish
+
+1. https://www.python.org/downloads/ saytidan Python'ni yuklab oling.
+2. O'rnatishda (Windows) **"Add Python to PATH"** katakchasini belgilang.
+3. Terminalda tekshiring:
+
+```bash
+python --version        # Windows
+python3 --version       # macOS / Linux
+```
+
+Versiya raqami chiqsa, o'rnatilgan.
+
+### Faylni ishga tushirish
+
+```bash
+python dars_01_ism_va_yosh.py        # Windows
+python3 dars_01_ism_va_yosh.py       # macOS / Linux
+```
+
+## Birinchi dastur
+
+Fayl yarating (`salom.py`) va ichiga yozing:
+
+```python
+print("Salom, dunyo!")
+```
+
+Ishga tushiring. Ekranda `Salom, dunyo!` chiqadi. Bu dasturlashdagi an'anaviy birinchi qadam.
+
+## Asosiy tushunchalar
+
+| Tushuncha | Ma'nosi | Misol |
+|---|---|---|
+| Izoh | Odam uchun eslatma, Python o'tkazib yuboradi | `# bu izoh` |
+| O'zgaruvchi | Qiymat saqlaydigan nomli quti | `age = 18` |
+| Qiymat | O'zgaruvchida saqlanadigan ma'lumot | `18`, `"Ali"` |
+| Funksiya | Tayyor buyruq | `print()`, `input()` |
+| Argument | Funksiyaga beriladigan qiymat | `print("Salom")` ichidagi `"Salom"` |
+| Ifoda | Hisoblanadigan yozuv | `age * 2` |
+
+### Ma'lumot turlari
+
+| Tur | Nima | Misol |
+|---|---|---|
+| `int` | butun son | `18`, `-5`, `0` |
+| `float` | kasr son | `3.14`, `0.5` |
+| `str` | matn (qo'shtirnoqda) | `"Salom"` |
+
+### Amallar
+
+| Belgi | Amal | Misol | Natija |
+|---|---|---|---|
+| `+` | qo'shish | `5 + 2` | `7` |
+| `-` | ayirish | `5 - 2` | `3` |
+| `*` | ko'paytirish | `5 * 2` | `10` |
+| `/` | bo'lish (natija doim `float`) | `5 / 2` | `2.5` |
+| `**` | daraja | `5 ** 2` | `25` |
+
+Amallar tartibi matematikadagidek: avval `**`, keyin `*` va `/`, oxirida `+` va `-`.
+Qavs tartibni o'zgartiradi: `(4 + 6) / 2` = `5.0`.
+
+### `input()` haqida eng muhim qoida
+
+`input()` foydalanuvchidan ma'lumot oladi va **har doim matn (`str`)** qaytaradi.
+Son kerak bo'lsa, o'rash kerak:
+
+```python
+year = int(input("Tug'ilgan yil: "))       # butun son
+wage = float(input("Soatlik haq: "))       # kasr bo'lishi mumkin
+```
+
+## Darslar ro'yxati
+
+Har dars `darslar/` papkasida. **0-dars bilan boshlang**, keyin tartib bilan davom eting.
 
 | Dars | Fayl | Mavzu |
 |---|---|---|
+| 0 | `darslar/dars_00_python_nima.py` | Python nima, atamalar, ma'lumot turlari, xato turlari |
 | 1 | `darslar/dars_01_ism_va_yosh.py` | `print()`, o'zgaruvchi, `str` va `int` |
 | 2 | `darslar/dars_02_oy_hafta_kun.py` | arifmetik amallar, o'zgaruvchi bilan hisoblash |
-| 3 | `darslar/dars_03_doira_yuzasi.py` | formulani kodga o'girish, `**`, `float` (importsiz) |
+| 3 | `darslar/dars_03_doira_yuzasi.py` | formulani kodga o'girish, `**`, `float` |
 | 4 | `darslar/dars_04_yosh_oy_kun_soat_daqiqa.py` | birliklarni ketma-ket aylantirish (zanjir usuli) |
 | 5 | `darslar/dars_05_orta_qiymat.py` | qavs va amallar tartibi, `/` natijasi `float` |
 | 6 | `darslar/dars_06_tort_amal.py` | `+ - * /`, print ichida hisoblash, nolga bo'lish xatosi |
@@ -41,13 +144,46 @@ Har dars alohida faylda, o'qitish uslubidagi izohlar bilan:
 | 14 | `darslar/dars_14_ikki_son_orta.py` | `input()` + o'rtacha qiymat |
 | 15 | `darslar/dars_15_quti_hajmi.py` | uchta `input()`, hajm formulasi |
 
-To'liq yechimlar: `darslar/yechimlar.py`
+To'liq yechimlar (izohlar bilan): `darslar/yechimlar.py`
 
-## Ishga tushirish
+> 16–20-darslar tez orada qo'shiladi.
 
-```bash
-python fayl_nomi.py
-```
+## Qanday o'rganish kerak
+
+1. Darsdagi kodni **o'qing va tushuning**.
+2. Kodni **o'zingiz yozing**, ko'chirmang.
+3. Qiymatlarni o'zgartirib, natija qanday o'zgarishini ko'ring.
+4. Faylning oxiridagi **mashqni** bajaring.
+5. Xato chiqsa, xato xabarini o'qing: u nima noto'g'ri ekanini aytib turadi.
+6. `yechimlar.py` ga faqat o'zingiz urinib ko'rgandan keyin qarang.
+
+Kod yozish suzishga o'xshaydi: o'qib emas, qilib o'rganiladi.
+
+## Xatolar lug'ati
+
+| Xato | Sababi | Misol |
+|---|---|---|
+| `SyntaxError` | yozuv xatosi: qavs yoki qo'shtirnoq yopilmagan | `print("Salom` |
+| `NameError` | mavjud bo'lmagan o'zgaruvchi ishlatildi | `print(x)` (x yaratilmagan) |
+| `TypeError` | mos kelmaydigan turlar | `2026 - "2008"` |
+| `ValueError` | qiymat noto'g'ri | `int("abc")`, `int("12.5")` |
+| `ZeroDivisionError` | nolga bo'lish | `5 / 0` |
+
+Xato xabarida qator raqami ko'rsatiladi. Avval o'sha qatorga, keyin undan oldingi qatorga qarang.
+
+## 1 haftalik reja
+
+Asosiy darslardan keyingi bosqich:
+
+| Kun | Mavzu |
+|---|---|
+| 1 | Takrorlash: `print`, o'zgaruvchi, `input`, amallar |
+| 2 | Shartlar: `if`, `elif`, `else` |
+| 3 | Sikllar: `for`, `while` |
+| 4 | Ro'yxatlar (`list`) va lug'atlar (`dict`) |
+| 5 | Funksiyalar |
+| 6 | Fayllar va xatolar bilan ishlash (`try/except`) |
+| 7 | Kichik loyiha |
 
 ## Muallif
 
