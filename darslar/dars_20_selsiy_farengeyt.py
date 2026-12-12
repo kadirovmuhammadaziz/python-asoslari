@@ -1,5 +1,5 @@
 # ============================================================
-# DARS 19
+# DARS 20
 # Topshiriq: foydalanuvchidan haroratni Selsiy (C) da so'rang
 # va uni Farengeyt (F) ga o'giring.
 # ------------------------------------------------------------

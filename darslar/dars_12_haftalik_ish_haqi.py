@@ -1,5 +1,5 @@
 # ============================================================
-# DARS 11
+# DARS 12
 # Topshiriq: foydalanuvchidan soatlik ish haqi va shu hafta
 # ishlagan soatlarini so'rang. Haftalik ish haqini chiqaring.
 # ------------------------------------------------------------

@@ -1,10 +1,10 @@
 # ============================================================
-# DARS 16
+# DARS 17
 # Topshiriq: foydalanuvchidan necha kun yashaganini so'rang.
 # Bu taxminan necha soat va daqiqaga teng ekanini hisoblang.
 # ------------------------------------------------------------
 # Bu darsda o'rganamiz:
-#   1) 4-darsdagi zanjir usulini input() bilan ishlatish
+#   1) 5-darsdagi zanjir usulini input() bilan ishlatish
 #   2) birliklarni aylantirish: kun -> soat -> daqiqa
 # ============================================================
 

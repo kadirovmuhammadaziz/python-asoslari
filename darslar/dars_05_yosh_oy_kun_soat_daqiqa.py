@@ -1,5 +1,5 @@
 # ============================================================
-# DARS 4
+# DARS 5
 # Topshiriq: yoshingizni taxminan oy, kun, soat va daqiqalarda
 # hisoblang. Kabisa yillarini hisobga olmang.
 # ------------------------------------------------------------

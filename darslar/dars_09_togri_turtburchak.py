@@ -1,5 +1,5 @@
 # ============================================================
-# DARS 8
+# DARS 9
 # Topshiriq: to'g'ri to'rtburchakning uzunligi 12, eni 8.
 # Uning perimetri va yuzasini hisoblang va chiqaring.
 # ------------------------------------------------------------

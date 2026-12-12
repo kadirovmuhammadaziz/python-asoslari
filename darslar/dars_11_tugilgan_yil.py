@@ -1,5 +1,5 @@
 # ============================================================
-# DARS 10
+# DARS 11
 # Topshiriq: foydalanuvchidan tug'ilgan yilini so'rang,
 # taxminiy yoshini hisoblang (joriy yil 2026).
 # ------------------------------------------------------------

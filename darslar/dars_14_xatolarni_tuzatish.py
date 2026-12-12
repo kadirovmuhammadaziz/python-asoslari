@@ -1,5 +1,5 @@
 # ============================================================
-# DARS 13
+# DARS 14
 # Topshiriq: quyidagi dasturda bir nechta xato bor. Toping
 # va tuzating.
 # ------------------------------------------------------------

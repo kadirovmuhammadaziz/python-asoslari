@@ -1,10 +1,10 @@
 # ============================================================
-# DARS 14
+# DARS 15
 # Topshiriq: foydalanuvchidan ikkita son so'rang va ularning
 # o'rtacha qiymatini chiqaring.
 # ------------------------------------------------------------
 # Bu darsda o'rganamiz:
-#   1) 5-dars (o'rtacha) + 10-dars (input) ni birlashtirish
+#   1) 6-dars (o'rtacha) + 11-dars (input) ni birlashtirish
 #   2) float() bilan kasr sonlarni qabul qilish
 # ============================================================
 
@@ -32,5 +32,5 @@ print("O'rtacha:", average)
 # MASHQ
 # ------------------------------------------------------------
 # 1) Uchta son uchun o'rtachani yozing (3 ga bo'lasiz).
-# 2) 5-dars bilan solishtiring: u yerda sonlar kodning ichida berilgan,
+# 2) 6-dars bilan solishtiring: u yerda sonlar kodning ichida berilgan,
 #    bu yerda foydalanuvchi kiritadi. Farqi nima?

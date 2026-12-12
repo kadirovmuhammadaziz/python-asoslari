@@ -1,5 +1,5 @@
 # ============================================================
-# DARS 17
+# DARS 18
 # Topshiriq: foydalanuvchidan ism va familiyasini so'rang,
 # so'ng quyidagi formatda chiqaring:
 #   Familiya, Ism      (masalan: Turgunov, Aziz)
@@ -9,12 +9,12 @@
 #   2) formatdagi vergul va bo'shliqni aniq yozish
 # ============================================================
 
-# 1-QADAM: ikkita matn olamiz (9-darsdagidek)
+# 1-QADAM: ikkita matn olamiz (10-darsdagidek)
 first_name = input("Ismingiz: ")
 last_name = input("Familiyangiz: ")
 
 # 2-QADAM: tartibni almashtirib chiqaramiz
-# 9-darsda:  {first_name} {last_name}
+# 10-darsda:  {first_name} {last_name}
 # Bu yerda: avval familiya, keyin vergul, bo'shliq, keyin ism.
 print(f"{last_name}, {first_name}")
 # Aziz, Turgunov kiritilsa -> Turgunov, Aziz

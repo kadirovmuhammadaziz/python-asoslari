@@ -67,7 +67,7 @@ Versiya raqami chiqsa, o'rnatilgan.
 ### Faylni ishga tushirish
 
 ```bash
-python dars_01_ism_va_yosh.py        # Windows
+python dars_02_ism_va_yosh.py        # Windows
 python3 dars_01_ism_va_yosh.py       # macOS / Linux
 ```
 
@@ -125,31 +125,32 @@ wage = float(input("Soatlik haq: "))       # kasr bo'lishi mumkin
 
 ## Darslar ro'yxati
 
-Har dars `darslar/` papkasida. **0-dars bilan boshlang**, keyin tartib bilan davom eting.
+Har dars `darslar/` papkasida. **1-dars bilan boshlang**, keyin tartib bilan davom eting.
 
 | Dars | Fayl | Mavzu |
 |---|---|---|
-| 0 | `darslar/dars_00_python_nima.py` | Python nima, atamalar, ma'lumot turlari, xato turlari |
-| 1 | `darslar/dars_01_ism_va_yosh.py` | `print()`, o'zgaruvchi, `str` va `int` |
-| 2 | `darslar/dars_02_oy_hafta_kun.py` | arifmetik amallar, o'zgaruvchi bilan hisoblash |
-| 3 | `darslar/dars_03_doira_yuzasi.py` | formulani kodga o'girish, `**`, `float` |
-| 4 | `darslar/dars_04_yosh_oy_kun_soat_daqiqa.py` | birliklarni ketma-ket aylantirish (zanjir usuli) |
-| 5 | `darslar/dars_05_orta_qiymat.py` | qavs va amallar tartibi, `/` natijasi `float` |
-| 6 | `darslar/dars_06_tort_amal.py` | `+ - * /`, print ichida hisoblash, nolga bo'lish xatosi |
-| 7 | `darslar/dars_07_kvadrat_va_kub.py` | daraja `**`, kvadrat va kub |
-| 8 | `darslar/dars_08_togri_turtburchak.py` | geometrik formulalar, qavs |
-| 9 | `darslar/dars_09_ism_va_familiya.py` | `input()`, f-string |
-| 10 | `darslar/dars_10_tugilgan_yil.py` | `int()`, `input()` doim matn qaytarishi |
-| 11 | `darslar/dars_11_haftalik_ish_haqi.py` | `float()`, `int()` va `float()` farqi |
-| 12 | `darslar/dars_12_ozgaruvchi_qiymati.py` | o'zgaruvchiga qayta qiymat berish |
-| 13 | `darslar/dars_13_xatolarni_tuzatish.py` | `SyntaxError`, xato qidirish tartibi |
-| 14 | `darslar/dars_14_ikki_son_orta.py` | `input()` + o'rtacha qiymat |
-| 15 | `darslar/dars_15_quti_hajmi.py` | uchta `input()`, hajm formulasi |
-| 16 | `darslar/dars_16_kunlarni_soatga.py` | birliklarni aylantirish (kun, soat, daqiqa) `input()` bilan |
-| 17 | `darslar/dars_17_familiya_ism.py` | f-string'da tartibni almashtirish |
-| 18 | `darslar/dars_18_chegirma.py` | foizni hisoblash, qadamlarga bo'lish |
-| 19 | `darslar/dars_19_selsiy_farengeyt.py` | formulani kodga o'girish, tekshirish nuqtalari |
-| 20 | `darslar/dars_20_doira_aylana.py` | doira yuzasi va aylana uzunligi |
+| 1 | `darslar/dars_01_python_haqida.py` | Python haqida to'liq ma'lumot: tarix, xususiyatlar, sohalar, atamalar, xatolar |
+| 2 | `darslar/dars_02_ism_va_yosh.py` | `print()`, o'zgaruvchi, `str` va `int` |
+| 3 | `darslar/dars_03_oy_hafta_kun.py` | arifmetik amallar, o'zgaruvchi bilan hisoblash |
+| 4 | `darslar/dars_04_doira_yuzasi.py` | formulani kodga o'girish, `**`, `float` |
+| 5 | `darslar/dars_05_yosh_oy_kun_soat_daqiqa.py` | birliklarni ketma-ket aylantirish (zanjir usuli) |
+| 6 | `darslar/dars_06_orta_qiymat.py` | qavs va amallar tartibi, `/` natijasi `float` |
+| 7 | `darslar/dars_07_tort_amal.py` | `+ - * /`, print ichida hisoblash, nolga bo'lish xatosi |
+| 8 | `darslar/dars_08_kvadrat_va_kub.py` | daraja `**`, kvadrat va kub |
+| 9 | `darslar/dars_09_togri_turtburchak.py` | geometrik formulalar, qavs |
+| 10 | `darslar/dars_10_ism_va_familiya.py` | `input()`, f-string |
+| 11 | `darslar/dars_11_tugilgan_yil.py` | `int()`, `input()` doim matn qaytarishi |
+| 12 | `darslar/dars_12_haftalik_ish_haqi.py` | `float()`, `int()` va `float()` farqi |
+| 13 | `darslar/dars_13_ozgaruvchi_qiymati.py` | o'zgaruvchiga qayta qiymat berish |
+| 14 | `darslar/dars_14_xatolarni_tuzatish.py` | `SyntaxError`, xato qidirish tartibi |
+| 15 | `darslar/dars_15_ikki_son_orta.py` | `input()` + o'rtacha qiymat |
+| 16 | `darslar/dars_16_quti_hajmi.py` | uchta `input()`, hajm formulasi |
+| 17 | `darslar/dars_17_kunlarni_soatga.py` | birliklarni aylantirish (kun, soat, daqiqa) `input()` bilan |
+| 18 | `darslar/dars_18_familiya_ism.py` | f-string'da tartibni almashtirish |
+| 19 | `darslar/dars_19_chegirma.py` | foizni hisoblash, qadamlarga bo'lish |
+| 20 | `darslar/dars_20_selsiy_farengeyt.py` | formulani kodga o'girish, tekshirish nuqtalari |
+| 21 | `darslar/dars_21_doira_aylana.py` | doira yuzasi va aylana uzunligi |
+| 22 | `darslar/dars_22_shart_if_else.py` | taqqoslash, `True`/`False`, `if`/`else`, chekinish, `%` |
 
 To'liq yechimlar (izohlar bilan): `darslar/yechimlar.py`
 
@@ -176,19 +177,20 @@ Kod yozish suzishga o'xshaydi: o'qib emas, qilib o'rganiladi.
 
 Xato xabarida qator raqami ko'rsatiladi. Avval o'sha qatorga, keyin undan oldingi qatorga qarang.
 
-## 1 haftalik reja
+## Keyingi mavzular
 
-Asosiy darslardan keyingi bosqich:
+Asosiy darslardan (1–21) keyin quyidagi mavzular ketma-ket o'tiladi:
 
-| Kun | Mavzu |
-|---|---|
-| 1 | Takrorlash: `print`, o'zgaruvchi, `input`, amallar |
-| 2 | Shartlar: `if`, `elif`, `else` |
-| 3 | Sikllar: `for`, `while` |
-| 4 | Ro'yxatlar (`list`) va lug'atlar (`dict`) |
-| 5 | Funksiyalar |
-| 6 | Fayllar va xatolar bilan ishlash (`try/except`) |
-| 7 | Kichik loyiha |
+| Bosqich | Mavzu | Holati |
+|---|---|---|
+| 1 | Shartlar: `if`, `else` (22-dars) | tayyor |
+| 2 | `elif` va mantiqiy amallar: `and`, `or`, `not` | keyingi |
+| 3 | Sikllar: `while`, `for`, `range()` | keyingi |
+| 4 | Ro'yxatlar (`list`), tuple, set | keyingi |
+| 5 | Lug'atlar (`dict`) | keyingi |
+| 6 | Funksiyalar | keyingi |
+| 7 | Fayllar bilan ishlash, `try/except` | keyingi |
+| 8 | Kichik loyiha | keyingi |
 
 ## Muallif
 

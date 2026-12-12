@@ -1,5 +1,5 @@
 # ============================================================
-# DARS 18
+# DARS 19
 # Topshiriq: do'kon mahsulot narxi va chegirma foizini beradi.
 # Foydalanuvchidan ikkalasini so'rang va chegirmadan keyingi
 # yakuniy narxni hisoblang.

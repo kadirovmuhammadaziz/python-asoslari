@@ -1,5 +1,5 @@
 # ============================================================
-# DARS 3
+# DARS 4
 # Topshiriq: radiusi 7 birlik bo'lgan doiraning yuzasini
 # hisoblang va konsolga chiqaring.
 # ------------------------------------------------------------

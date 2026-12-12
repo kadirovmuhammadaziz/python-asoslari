@@ -1,5 +1,5 @@
 # ============================================================
-# DARS 6
+# DARS 7
 # Topshiriq: berilgan ikkita son uchun yig'indi, ayirma,
 # ko'paytma va bo'linmani hisoblang va konsolga chiqaring.
 # ------------------------------------------------------------

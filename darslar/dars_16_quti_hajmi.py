@@ -1,5 +1,5 @@
 # ============================================================
-# DARS 15
+# DARS 16
 # Topshiriq: foydalanuvchidan to'g'ri to'rtburchak shaklidagi
 # qutining uzunligi, eni va balandligini so'rang. Hajmini
 # hisoblang va chiqaring.
@@ -7,12 +7,12 @@
 # Bu darsda o'rganamiz:
 #   1) uchta input() ketma-ket ishlatish
 #   2) hajm formulasi
-#   3) 8-dars (yuza) va 14-dars (input) ni birlashtirish
+#   3) 9-dars (yuza) va 15-dars (input) ni birlashtirish
 # ============================================================
 
 # 1-QADAM: formula
 #   Hajm = uzunlik * en * balandlik
-#   (8-darsdagi yuza = uzunlik * en edi, endi balandlik qo'shildi)
+#   (9-darsdagi yuza = uzunlik * en edi, endi balandlik qo'shildi)
 
 # 2-QADAM: uchta qiymatni so'raymiz
 # O'lchamlar kasr bo'lishi mumkin (masalan 2.5 metr), shuning uchun float().
@@ -40,4 +40,4 @@ print("Hajm:", volume)
 # ------------------------------------------------------------
 # 1) Qutining to'liq sirt yuzasini ham chiqaring:
 #    2 * (length * width + length * height + width * height)
-# 2) Kub uchun (barcha tomonlar teng) hajmni 7-dars bilan solishtiring.
+# 2) Kub uchun (barcha tomonlar teng) hajmni 8-dars bilan solishtiring.

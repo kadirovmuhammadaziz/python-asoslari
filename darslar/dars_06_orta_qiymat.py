@@ -1,5 +1,5 @@
 # ============================================================
-# DARS 5
+# DARS 6
 # Topshiriq: berilgan to'rtta butun sonning o'rtacha qiymatini
 # hisoblang va float ko'rinishida chiqaring.
 # ------------------------------------------------------------

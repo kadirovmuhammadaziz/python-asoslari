@@ -1,10 +1,10 @@
 # ============================================================
-# DARS 20
+# DARS 21
 # Topshiriq: foydalanuvchidan doira radiusini so'rang.
 # Uning yuzasi va aylana uzunligini hisoblang.
 # ------------------------------------------------------------
 # Bu darsda o'rganamiz:
-#   1) 3-darsni (doira yuzasi) input() bilan birlashtirish
+#   1) 4-darsni (doira yuzasi) input() bilan birlashtirish
 #   2) bitta formuladan ikkinchisiga o'tish
 # ============================================================
 
@@ -13,7 +13,7 @@
 #   Aylana uzunligi = 2 * π * r
 
 # 2-QADAM: π va radius
-pi = 3.14159                        # 3-darsdagidek, importsiz
+pi = 3.14159                        # 4-darsdagidek, importsiz
 r = float(input("Radius: "))        # kasr bo'lishi mumkin
 
 # 3-QADAM: hisoblaymiz

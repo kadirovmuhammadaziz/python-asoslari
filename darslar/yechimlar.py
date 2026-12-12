@@ -9,7 +9,7 @@ pi = 3.14159  # π soni. Import kerak emas, o'zimiz o'zgaruvchiga yozamiz
 
 
 # ------------------------------------------------------------
-# 1-dars: ism va yoshni chiqarish
+# 2-dars: ism va yoshni chiqarish
 # ------------------------------------------------------------
 def q1():
     name = "Muhammadaziz"   # matn (str) - qo'shtirnoq ichida
@@ -18,7 +18,7 @@ def q1():
 
 
 # ------------------------------------------------------------
-# 2-dars: 21 yosh = necha oy, hafta, kun (kabisa yilisiz)
+# 3-dars: 21 yosh = necha oy, hafta, kun (kabisa yilisiz)
 # ------------------------------------------------------------
 def q2():
     age = 21
@@ -31,7 +31,7 @@ def q2():
 
 
 # ------------------------------------------------------------
-# 3-dars: radiusi 7 bo'lgan doira yuzasi
+# 4-dars: radiusi 7 bo'lgan doira yuzasi
 # ------------------------------------------------------------
 def q3():
     r = 7
@@ -40,7 +40,7 @@ def q3():
 
 
 # ------------------------------------------------------------
-# 4-dars: yoshni oy, kun, soat, daqiqada
+# 5-dars: yoshni oy, kun, soat, daqiqada
 # ------------------------------------------------------------
 def q4():
     age = 18
@@ -55,7 +55,7 @@ def q4():
 
 
 # ------------------------------------------------------------
-# 5-dars: 4 ta butun sonning o'rtachasi (float ko'rinishida)
+# 6-dars: 4 ta butun sonning o'rtachasi (float ko'rinishida)
 # ------------------------------------------------------------
 def q5():
     a, b, c, d = 4, 7, 10, 3          # to'rtta qiymat bir qatorda
@@ -64,7 +64,7 @@ def q5():
 
 
 # ------------------------------------------------------------
-# 6-dars: ikki son ustida 4 ta amal
+# 7-dars: ikki son ustida 4 ta amal
 # ------------------------------------------------------------
 def q6():
     a, b = 20, 4
@@ -75,7 +75,7 @@ def q6():
 
 
 # ------------------------------------------------------------
-# 7-dars: sonning kvadrati va kubi
+# 8-dars: sonning kvadrati va kubi
 # ------------------------------------------------------------
 def q7():
     n = 5
@@ -84,7 +84,7 @@ def q7():
 
 
 # ------------------------------------------------------------
-# 8-dars: to'g'ri to'rtburchak perimetri va yuzasi
+# 9-dars: to'g'ri to'rtburchak perimetri va yuzasi
 # ------------------------------------------------------------
 def q8():
     length = 12
@@ -94,7 +94,7 @@ def q8():
 
 
 # ------------------------------------------------------------
-# 9-dars: ism va familiyani so'rab, "Hello, John Smith!" chiqarish
+# 10-dars: ism va familiyani so'rab, "Hello, John Smith!" chiqarish
 # ------------------------------------------------------------
 def q9():
     first = input("Ismingiz: ")        # input() foydalanuvchidan matn oladi
@@ -103,7 +103,7 @@ def q9():
 
 
 # ------------------------------------------------------------
-# 10-dars: tug'ilgan yildan yoshni hisoblash
+# 11-dars: tug'ilgan yildan yoshni hisoblash
 # ------------------------------------------------------------
 def q10():
     year = int(input("Tug'ilgan yilingiz: "))  # input() matn beradi -> int() son qiladi
@@ -111,7 +111,7 @@ def q10():
 
 
 # ------------------------------------------------------------
-# 11-dars: haftalik ish haqi
+# 12-dars: haftalik ish haqi
 # ------------------------------------------------------------
 def q11():
     wage = float(input("Soatlik ish haqi: "))        # kasr bo'lishi mumkin -> float
@@ -120,7 +120,7 @@ def q11():
 
 
 # ------------------------------------------------------------
-# 12-dars: o'zgaruvchiga yangi qiymat berish
+# 13-dars: o'zgaruvchiga yangi qiymat berish
 # ------------------------------------------------------------
 def q12():
     number = 10
@@ -131,7 +131,7 @@ def q12():
 
 
 # ------------------------------------------------------------
-# 13-dars: xatolarni topish va tuzatish
+# 14-dars: xatolarni topish va tuzatish
 # ------------------------------------------------------------
 def q13():
     # Xatolar:
@@ -146,7 +146,7 @@ def q13():
 
 
 # ------------------------------------------------------------
-# 14-dars: ikki sonning o'rtachasi
+# 15-dars: ikki sonning o'rtachasi
 # ------------------------------------------------------------
 def q14():
     a = float(input("Birinchi son: "))
@@ -155,7 +155,7 @@ def q14():
 
 
 # ------------------------------------------------------------
-# 15-dars: quti hajmi
+# 16-dars: quti hajmi
 # ------------------------------------------------------------
 def q15():
     length = float(input("Uzunlik: "))
@@ -165,7 +165,7 @@ def q15():
 
 
 # ------------------------------------------------------------
-# 16-dars: kunlarni soat va daqiqaga aylantirish
+# 17-dars: kunlarni soat va daqiqaga aylantirish
 # ------------------------------------------------------------
 def q16():
     days = float(input("Necha kun yashagansiz: "))
@@ -176,7 +176,7 @@ def q16():
 
 
 # ------------------------------------------------------------
-# 17-dars: "Familiya, Ism" formati
+# 18-dars: "Familiya, Ism" formati
 # ------------------------------------------------------------
 def q17():
     first = input("Ismingiz: ")
@@ -185,7 +185,7 @@ def q17():
 
 
 # ------------------------------------------------------------
-# 18-dars: chegirmadan keyingi narx
+# 19-dars: chegirmadan keyingi narx
 # ------------------------------------------------------------
 def q18():
     price = float(input("Narx: "))
@@ -195,7 +195,7 @@ def q18():
 
 
 # ------------------------------------------------------------
-# 19-dars: Selsiy -> Farengeyt
+# 20-dars: Selsiy -> Farengeyt
 # ------------------------------------------------------------
 def q19():
     celsius = float(input("Selsiy: "))
@@ -204,7 +204,7 @@ def q19():
 
 
 # ------------------------------------------------------------
-# 20-dars: doira yuzasi va aylana uzunligi
+# 21-dars: doira yuzasi va aylana uzunligi
 # ------------------------------------------------------------
 def q20():
     r = float(input("Radius: "))
@@ -217,5 +217,5 @@ def q20():
 # ------------------------------------------------------------
 if __name__ == "__main__":
     for i in range(1, 21):
-        print(f"\n--- {i}-dars ---")
+        print(f"\n--- {i + 1}-dars ---")
         globals()[f"q{i}"]()   # q1(), q2(), ... q20() ni nomi bo'yicha chaqiradi

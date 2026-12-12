@@ -1,5 +1,5 @@
 # ============================================================
-# DARS 9
+# DARS 10
 # Topshiriq: foydalanuvchidan ism va familiyasini so'rang,
 # ikkita o'zgaruvchida saqlang va quyidagicha chiqaring:
 #   Hello, John Smith!

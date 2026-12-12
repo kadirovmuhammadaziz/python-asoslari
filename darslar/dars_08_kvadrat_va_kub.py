@@ -1,5 +1,5 @@
 # ============================================================
-# DARS 7
+# DARS 8
 # Topshiriq: berilgan sonning kvadratini va kubini hisoblang
 # va konsolga chiqaring.
 # ------------------------------------------------------------
