@@ -130,7 +130,7 @@ Har dars `darslar/` papkasida. **1-dars bilan boshlang**, keyin tartib bilan dav
 | Dars | Fayl | Mavzu |
 |---|---|---|
 | 1 | `darslar/dars_01_python_haqida.py` | Python haqida to'liq ma'lumot: tarix, xususiyatlar, sohalar, atamalar, xatolar |
-| 2 | `darslar/dars_02_ism_va_yosh.py` | `print()`, o'zgaruvchi, `str` va `int` |
+| 2 | `darslar/dars_02_ism_va_yosh.py` | `print()`, o'zgaruvchi (batafsil: nom qoidalari, qiymatni o'zgartirish), `str` va `int` |
 | 3 | `darslar/dars_03_oy_hafta_kun.py` | arifmetik amallar, o'zgaruvchi bilan hisoblash |
 | 4 | `darslar/dars_04_doira_yuzasi.py` | formulani kodga o'girish, `**`, `float` |
 | 5 | `darslar/dars_05_yosh_oy_kun_soat_daqiqa.py` | birliklarni ketma-ket aylantirish (zanjir usuli) |
